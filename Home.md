@@ -22,12 +22,10 @@ José Luis Vargas Vargas, carné: 2023058736
 
 
 ## Índice:
-
-1. [Introducción](#Introducción)
-2. [Diagramas](#diagramas)
-   - [Diagrama de Arquitectura](#diagrama-de-arquitectura)
-   - [Diagrama de Clases](#diagrama-de-clases)
-3. [Aprendizajes Académicos](#aprendizajes-académicos)
-4. [Manual de Usuario](#manual-de-usuario)
-
+1. [Introducción](Introducción)
+2. [Diagramas](Diagramas)
+   - [Diagrama de Arquitectura](Diagramas#diagrama-de-arquitectura)
+   - [Diagrama de Clases](Diagramas#diagrama-de-clases)
+3. [Aprendizajes Académicos](Aprendizajes-Académicos)
+4. [Manual de Usuario](Manual-de-Usuario)
 
